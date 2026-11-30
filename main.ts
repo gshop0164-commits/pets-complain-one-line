@@ -3,8 +3,9 @@
 // The joke, and why it is built this way: a cat's complaint needs one
 // concrete, instantly recognisable detail — the expensive bed ignored for
 // the cardboard box it came in — and then the turn: the cat concludes the
-// human has simply never met a cat before. Deadpan, no setup outside the
-// line itself, because the judge reads exactly one line.
+// human has simply never met a cat before. That last clause is the whole
+// joke: the cat is not angry, it is professionally disappointed. Deadpan,
+// no setup outside the line itself, because the judge reads exactly one line.
 //
 // The program writes that single line to /output/entry.txt (or
 // $MAKEFUN_OUTPUT_DIR/entry.txt when set, so it can be run locally). It
